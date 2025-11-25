@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://bextussusa.github.io/spyn2//sitemap.xml
+
